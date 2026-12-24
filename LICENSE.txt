@@ -1,0 +1,4 @@
+Copyright (c) 2026 Mirzaeimh. All rights reserved.
+
+No permission is granted to copy, modify, distribute or sell this software without written permission.
+The embedded Vazirmatn font is not covered by this notice; see FONT-LICENSE.txt.
